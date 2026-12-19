@@ -1,0 +1,32 @@
+# --- Secrets (never commit these) ---
+.env
+*.env
+.streamlit/secrets.toml
+secrets/
+*.key
+*.pem
+
+# --- Python virtual environment ---
+venv/
+.venv/
+env/
+
+# --- Python cache files ---
+__pycache__/
+*.py[cod]
+
+# --- Jupyter Notebook ---
+.ipynb_checkpoints/
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS-generated files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Raw/unprocessed measurement data (optional, see note below) ---
+# data/raw/
