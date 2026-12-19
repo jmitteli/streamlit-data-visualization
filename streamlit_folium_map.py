@@ -12,9 +12,10 @@ def haversineDistance(lat1, lon1, lat2, lon2):
     a = sin((lat2 - lat1) / 2) ** 2 + cos(lat1) * cos(lat2) * sin((lon2 - lon1) / 2) ** 2
     return earthRadius * 2 * asin(sqrt(a))
 
+url = "https://github.com/jmitteli/streamlit-data-visualization/Location.csv"
 
 # Luetaan GPS-data
-df = pd.read_csv("/storage/dev/school/math_assignment_28/data/Location.csv")
+df = pd.read_csv(url)
 latitudes = df["Latitude (°)"]
 longitudes = df["Longitude (°)"]
 
